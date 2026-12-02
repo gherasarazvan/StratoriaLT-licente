@@ -1,9 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.57.0
+versiune=1.58.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.57.0.exe
-sha256=3b41de4f9f79afbcc6a435b2f02a2458028d8417a1d4a5eca3da3a46f13bb5bb
-marime=1905441
-noutati=Biblioteca de simboluri (SIMBOLURI / SMB): caminele se deseneaza ca pe planurile topografice, cerc cu litera retelei - A apa, C canalizare, E electric, G gaze, T telecomunicatii, TF termoficare, AP apeduct.
-noutati=In desenele in care aceste simboluri erau deja inserate, blocurile se refac singure la deschidere si toate inserarile se actualizeaza.
-sig=gxzY8LCkIatgxnhNBmG-20KUV7ZW-t19X2yq03Q_eAsvl-wshA6sKFiCcp9GJ3DTTpUsy6jX-LinFPfx9aBws97iaBUj3lMot3HAmB6Oy_AT8qCshzLylontkOszRQF2BRqvXf-varXXi8M_JhIqupMstpflH8n5RZehThS5uG-PRn-iYM5cP3rvjojSJVoVLD96K-qx1PCeaD4yRK-1qZklVXZWuygDZ9VwJvOtXbbR-AxSgixWNM7jHPA44rlHa4BfjkFG1-p5UAuiUO1-sQfyYx53SIpMRhKSHDD3ijryak2PbArLnCW-hzhz1ky7YI355YhrUsbW56jyYSRcMQ
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.58.0.exe
+sha256=d7a15164f4028e87e33ef394f674f987b725d481f02b4127b7dc151a0c085566
+marime=1917349
+noutati=Biblioteca de simboluri (SIMBOLURI / SMB): 78 de simboluri au acum exact forma si dimensiunile din modelele DXF primite (stalpi, camine, hidranti, vane, fantani, foraje, arbori, borne, semafoare, roza vanturilor...), cu texte si hasuri pline.
+noutati=Borna kilometrica, borna hectometrica si numarul postal au atribut (valoarea se cere la inserare). Simboluri noi: stalp electric de linie, stalp iluminat si troleibuz, Gager, Pd.
+noutati=In desenele deja facute, blocurile STLT_S_* se refac singure la deschidere si inserarile existente se actualizeaza.
+sig=uA6kY_SDrsqOL_pz37azg-BZgfYp3Zj8lrXIsrVMzm-V_3Yv_4wAEhQyGHDCm8OY38Pfm91pvvaapkSGaQftZNiRFGmP4HTsadx6wdGyMOjACx_qjZkLxXcN0boGvSncId9VEwMMsx5saz0IkGupXKdhlWZHCsPrHzFQ_6CkVEk0gpBOyc4GltZC3oiIfUjomj6R4usqBf4o49PibCu6tkPQ6tK8l0guR0R7Oe8j17jF2wHPOXMOFphc80f1F6jpYmB_i0LHfQjpLBX5FDba9DWNirioEgZ9cCasi1JU3g6_QCWAy5upuMkFaDw4NtOwoazh1o-zEt2g1zDfLaN69g
