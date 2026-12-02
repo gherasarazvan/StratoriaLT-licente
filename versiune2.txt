@@ -1,12 +1,11 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.61.0
+versiune=1.62.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.61.0.exe
-sha256=68bf779599981eb086cf2c4d44dccdb8702537fe74e1938a0eaa45402ba454cd
-marime=5944329
-noutati=Iconite noi (stilul Tenta): desenul in culoarea panoului, pe fond colorat transparent; fiecare panou are culoarea lui.
-noutati=Alegi stilul iconitelor (Tenta, Gradient, doar desenul, Card, Clasic) si tema (automat, deschisa, inchisa) in Setari - Proiect - Aspect.
-noutati=Ribbon aranjat: butoanele mari cu cele mici in jurul lor, cate doua una sub alta; etichete mai scurte, titlul complet in tooltip.
-noutati=Grila de puncte din modelul 3D (GRILAMODEL / GRM) are buton mare in panoul Profile si 3D.
-noutati=Dupa ACTUALIZARE, AutoCAD reporneste dupa 8 secunde, ca agentul de licente Autodesk sa nu se mai inchida cu eroare.
-sig=g1K076mKGA72htWP3PZTMyiU6TIs40V7SFaNFD-t0zSL0TZRGrurLohXsogg_9zQH278Y8kIHRlRirCB_td2wV8HPRfTFfG4lhf-6bavOkFVFl7AR75wg_HUy3smSD_1NvhMjsqDj6fW7H8TjA6UFXow-vArHFOgRUPY0DrLNErD7McEe97xoFvQshuFshD6KWnY3_5m_D3zj_dCZefp4URHQsopJ1P8byIg3EUg6ThVJhpgvGZmcic9tsM57DIvi6MF_h5WuItLXHHlaefKEeRHPcXUJfd3bCQOZnnKgduCgr_SDWu4d5dkO9BBbjl30HL_thqYmxUO4fXKydbXug
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.62.0.exe
+sha256=46910f9799c5659e891653eedc9c6f05a3cd6ba8f1721d365fbea0bf0d1c6978
+marime=5951929
+noutati=COTARE (CTR): doar lungimile laturilor; fereastra cu doua variante: Automat sau aspectul ales (stil, zecimale, inaltime, sufix m), cu previzualizare
+noutati=DTS / DTL: numele si suprafata loturilor stau in intregime in lot (orizontal, in lungul loturilor inguste, pe un rand sau micsorat), la fel la toate loturile
+noutati=FITCMTOATE (FCT): reajusteaza si chenarele caminelor de refulare si le numara separat
+noutati=Scoasa comanda SUPLEGARE (LSU); RSU leaga in continuare textele singur
+sig=WPFKXZxfkaU0TLaRMJHGw-XqKTJaRpeESk3haI9_Ip6TvnBulGyaoqGMXtAU8eRB_QGoe5nkq2EZdREx63xHQMcvwSgZiwClUy4qzk0HC8Hr-82Evi4SBSD0n5luxpuAPbvUtYC3i1fg1HbQDj16KZUAS1Wit_V-8OXeo393Rsh6hgctrL_OEzYWq7T7TAlonQOJVLLH2TAsTH8XjnMlkgEGju2SvAp6CF78TJCR9SApNAUty-0Q2vjR_FKvKCt5U2--cJnhigfGw2iXwdHxFZNe08N6ZcyS2UkcKCWFv99Wp_fVvSukae6r4EuUzTdkm6jpNk4c05lcdR6p2IOeVg
