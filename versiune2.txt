@@ -1,9 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.55.0
+versiune=1.57.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.55.0.exe
-sha256=a72a0a38a9cb752473dfc97fc6e431eeafe024e045510cfff51c3f8f3e1ae453
-marime=1896539
-noutati=Text conducta de refulare (TXTLREF / TRF, panoul Retele - Canalizare): scrie langa conducta "PEID PE100 PN10" si "L = ...m", aliniat dupa conducta, exact ca Dn 250 / Dn 315. Primul rand se schimba din Setari - Camine si conducte.
-noutati=Din 1.54.0: la caminul de refulare (CAMINREF / CRF) scrii tu numele complet, fara CM, iar chenarul se ia dupa text.
-sig=LDNIo0PIUOqHuG7GIkKrDGvmb4lca6vILQvYbQgl4ifXI-57YLP2rgkG2dIIembqxWU7U948AiH7-n2v6HuEC-Q_d1hgGk9WxI1teF2b4q2zjXvIJF2f2fHdP548TzH-zjJbzCdCwjfviuWfyhBQbrEQuMRVesDqzG5_LacA_xU-jz_muTIbnORzz0CEsaA-6-zmGasoBGmnlW_b-1yz2hZVyUOJ7tdTEr_1d_tkc2p5MDqRu0L_5JelmRl8OwJC0yaE0_WbnT2i7dR4WX9MBt0qKFiDUHEmzsiHV3G0jFtHMmVIgydPXg05ZXZqBsNimthR82e30j1dqdvb9D0c8A
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.57.0.exe
+sha256=6b7786f9f343a7bcdfd737346682b95aa3d8f86c9f5c52a6905a579de74c925f
+marime=1898160
+noutati=Biblioteca de simboluri (SIMBOLURI / SMB): caminele se deseneaza ca pe planurile topografice, cerc cu litera retelei - A apa, C canalizare, E electric, G gaze, T telecomunicatii, TF termoficare, AP apeduct.
+noutati=In desenele in care aceste simboluri erau deja inserate, blocurile se refac singure la deschidere si toate inserarile se actualizeaza.
+sig=YohafjcWfqSg9kRNwjA629EQ7jhfW8N6duqg6IRMIhxOLBmCpW3zD-uChpsqp7VKH6_fpsRPSDs9gAyvJJLoVbY4mjohlrSnXanAFisQHXe1KS1bXkguDtZ1IsHD9ACV-FNWMM6XwMq_QXxJu0lfZ4_hSlCfuupSAb1rc1Mg7N4Vhb18i5oWDkpKFVXr-XdITtPfnjJP3FsH4k3moSCox9ZTaV41cRZhN1JaNbAVPfMu2BUxFrBjjYKlpxRl4CpPM2qrhrB2-nhZ5Ndqtojqgk8UmK03jCzvFs3A1i9-ekp6d53XOzSvgdgHMk7A-yk5HVtgsgPPV8axI8CkIBqMvw
