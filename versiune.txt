@@ -9,3 +9,4 @@ noutati=FITCMTOATE transforma blocurile vechi CHENAR_CM_* in chenare fara bloc.
 noutati=Simbolul Nord1 nu mai e oglindit; toate simbolurile verificate fata de modele.
 noutati=La importul punctelor, cand alegi Est pe coloana lui Nord, Nord trece singur pe coloana veche a lui Est (si invers).
 noutati=GRILAMODEL (GRM): grila de puncte din modelul 3D, cu pasul ales si cota interpolata din model (si optiunea Grila in COTAMODEL).
+sig=pMrA8KGXYR8W4rPs1u1re0_zkPulieAGiOSpi3iBOWF0Dks912VlU-G8FhMoSuaMgurTTqbttxgSoJY_b7oB91tSIGNidS73-ZFUjKHHSQ9_JYPx4bOMNW5_CyeoXqEo_1BxYo_q9elt_KCZOvzjLxo2GEfzu_EFUR87ajgklhRaLoC1GXBmc4M488g24-vwWxEJZjH78CJ5ouaBllxR-TzXj64hBxjQ7vnkvxBwbBQZliNZwL5k3Funa2dw7-B83Jt4YhXI1RDOLQD2LPd-EOKPKfmGVFL0ITXYJlOoGHYPzlyBEGUiKNVr2anb06SqHNDVsVCwG-gwmVa1pf9YGA
