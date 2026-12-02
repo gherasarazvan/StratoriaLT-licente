@@ -2,9 +2,10 @@ STRATORIALT-VERSIUNE-1
 versiune=1.59.0
 data=20261202
 url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.59.0.exe
-sha256=f7a1faf0996347603ed15be52dfa8375a8d1e90e7d6f19df529212c2bd4fc96e
-marime=1920667
+sha256=318d073b962e3c9dce9a5f70280ca6760c883977497bcdac8edc368da8ad947d
+marime=1921247
 noutati=Chenarele de camin (INSCM2 / CAMINREF) nu mai sunt blocuri CHENAR_CM_*: sunt polilinie + texte grupate si se reajusteaza singure cand schimbi un text (CR recalculat).
 noutati=FITCMTOATE transforma blocurile vechi CHENAR_CM_* in chenare fara bloc.
 noutati=Simbolul Nord1 nu mai e oglindit; toate simbolurile verificate fata de modele.
-sig=eCVFSsZaQgrPog0eQ-I7WVAzV3Qsg7v_Pp3ms7SYaiEDlpEqx308vMC_0DhgkMm0IMFyZBmUrmMNuSFtejqdtHvx503hXgIuNmqA__RuKAGMsOUfc-_WHDZt2FigohVBBtA48lCXScBs8VtxGjKt7QFkIsEWqq3833jeQAdmqApPQO8SshRjeqO6YzQIVh3CqJ8qxDN4A4mBlMgwQ5cxP0WU-vphSwAuXV_MdC-KnWrtx1lC5koTgaVDbE2958ghjyFJt2MJtqrhcUsgWtHz6VmiGHvhVwMjKxUM7V_6ko2tgjbnim8s7GlUOKepJIVEJ3TjPbzA8ef17W4yNb_sVg
+noutati=La importul punctelor, cand alegi Est pe coloana lui Nord, Nord trece singur pe coloana veche a lui Est (si invers).
+sig=u2CkJBsNvHraIHQmyOZxNae9wnBfITqHd8zCGS0Jgd6Z89n8NLPwRUPq89iLogycpx_2_FfAfvXIEqof9rkKAaceJ0lbGnWpRncE3E3AOco5_YaWqInzJvnLT-ggA2yH4pxWw310t3fa5BEOjgnA-ysYf0AjWu77s69Dx5ile4fhWUc_e74vQT7mxJ0xfl163eQhD8JaICCplqPtVBC-IYALFTgfbbFzX8Cx7ivjCjMTH0zWvCo6GI-6AlhWCohws2K5CTpUaNA4EX25GA_wsjlm3SK5jTAtiPJ6i9KbX_zvnSoOcffUy_8Tq46SyOX98u1tj99dOzQpC7xvIziPcw
