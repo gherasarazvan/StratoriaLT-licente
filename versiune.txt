@@ -1,9 +1,12 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.58.1
+versiune=1.59.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.58.1.exe
-sha256=a9ece2a7b765b01580bc1817bd2fe02d11df36ae6c55680d1c132bf99559b982
-marime=1918341
-noutati=Corectura: in 1.58.0 AutoCAD se putea inchide la deschiderea desenului (refacerea simbolurilor cu text). Acum textele simbolurilor se pun direct in pozitia din model.
-noutati=Oprire de urgenta a refacerii automate a simbolurilor: fisierul gol %APPDATA%\StratoriaLT\fara-simboluri.txt (sau Setari - Coordonate si simboluri).
-sig=bJcCR3Tk43-j6Qx29rxrSLMvPLxYs8suB---Ge_f82aTsV4PfYiX7jMDAEkigmscrCXPIXykJoZhU7yBRX1JH3SWWcP4MXODh6pJJRI8_tk4AaJbMJE5FXom-Y43tBR5gvFRM_SULWrqe_klnzZP5tkTXAwBdi6AFyiqWaTbBoj_ku6B5Fki2U4AKNhxZvkO8gFZE8xQuE-SL853VYQUKB13YddzVivTinS28AWsOPdvrrNaPqJAFInLMTWfISwbxqMQRWz-UmEyhhO1Z-Vhhym9B6LsbM33diDDnsn9TgIxH2k5AJc17P9j36ur24jd_Mg7QzZn4cWXa0DTPMQxCw
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.59.0.exe
+sha256=89b264f1cc8a5e8350aa96ff11ef6514058381ed58dfb0d5c9c28cdd689ebb02
+marime=1923739
+noutati=Chenarele de camin (INSCM2 / CAMINREF) nu mai sunt blocuri CHENAR_CM_*: sunt polilinie + texte grupate si se reajusteaza singure cand schimbi un text (CR recalculat).
+noutati=FITCMTOATE transforma blocurile vechi CHENAR_CM_* in chenare fara bloc.
+noutati=Simbolul Nord1 nu mai e oglindit; toate simbolurile verificate fata de modele.
+noutati=La importul punctelor, cand alegi Est pe coloana lui Nord, Nord trece singur pe coloana veche a lui Est (si invers).
+noutati=GRILAMODEL (GRM): grila de puncte din modelul 3D, cu pasul ales si cota interpolata din model (si optiunea Grila in COTAMODEL).
+sig=pMrA8KGXYR8W4rPs1u1re0_zkPulieAGiOSpi3iBOWF0Dks912VlU-G8FhMoSuaMgurTTqbttxgSoJY_b7oB91tSIGNidS73-ZFUjKHHSQ9_JYPx4bOMNW5_CyeoXqEo_1BxYo_q9elt_KCZOvzjLxo2GEfzu_EFUR87ajgklhRaLoC1GXBmc4M488g24-vwWxEJZjH78CJ5ouaBllxR-TzXj64hBxjQ7vnkvxBwbBQZliNZwL5k3Funa2dw7-B83Jt4YhXI1RDOLQD2LPd-EOKPKfmGVFL0ITXYJlOoGHYPzlyBEGUiKNVr2anb06SqHNDVsVCwG-gwmVa1pf9YGA
