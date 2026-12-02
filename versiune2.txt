@@ -1,9 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.54.0
+versiune=1.55.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.54.0.exe
-sha256=ec74cd3b024cf5da30e5b937475a4967ee7a38585b975b38cba19832fd856eed
-marime=1891220
-noutati=Camin de refulare (CAMINREF / CRF): chenarul nu mai pune CM in fata - scrii tu numele complet al caminului, iar chenarul se ia singur dupa lungimea textului (si cand il schimbi cu dublu-click).
-noutati=Din 1.53.0: CAMINREF pune caminul de refulare (1 x 1 m, stratul Camin vizitare) cu click, il aliniaza dupa conducta (ca TORIENT) si ii scrie numele intr-un chenar; simbolul e si in SIMBOLURI, la Apa si canalizare.
-sig=rjnuNgluX6r7fLpn_OB7wXAtKi9ZZMdXW-TSZbcYoiMmTmAKAq_Z3Lb047F3RY9Uijr5lly_9IxDHmHpKk519Q0ffFoDK_al1nbZi-cPjfMdENzAyVzLcP2hGNvzZ_hFJkHNsHDkgPdryQ8du__S-LvDejEVNLaCGoZAnZSIka0Q1RmBfHIHvvWoKqZThUv2wj1qL3sngzIzOFJu5bsa_FNG_w_051LiIYo1KcRhXxJFJoap2txPN0GIsjkViCyFApdPMp9P9BVV1Vi93VspE9ezY1EoFSR9tqaCb-ZmeHzlEYiA0md0149Njrhqyogv7jw1Vcyi3_huEUlaWTkYBA
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.55.0.exe
+sha256=a72a0a38a9cb752473dfc97fc6e431eeafe024e045510cfff51c3f8f3e1ae453
+marime=1896539
+noutati=Text conducta de refulare (TXTLREF / TRF, panoul Retele - Canalizare): scrie langa conducta "PEID PE100 PN10" si "L = ...m", aliniat dupa conducta, exact ca Dn 250 / Dn 315. Primul rand se schimba din Setari - Camine si conducte.
+noutati=Din 1.54.0: la caminul de refulare (CAMINREF / CRF) scrii tu numele complet, fara CM, iar chenarul se ia dupa text.
+sig=LDNIo0PIUOqHuG7GIkKrDGvmb4lca6vILQvYbQgl4ifXI-57YLP2rgkG2dIIembqxWU7U948AiH7-n2v6HuEC-Q_d1hgGk9WxI1teF2b4q2zjXvIJF2f2fHdP548TzH-zjJbzCdCwjfviuWfyhBQbrEQuMRVesDqzG5_LacA_xU-jz_muTIbnORzz0CEsaA-6-zmGasoBGmnlW_b-1yz2hZVyUOJ7tdTEr_1d_tkc2p5MDqRu0L_5JelmRl8OwJC0yaE0_WbnT2i7dR4WX9MBt0qKFiDUHEmzsiHV3G0jFtHMmVIgydPXg05ZXZqBsNimthR82e30j1dqdvb9D0c8A
