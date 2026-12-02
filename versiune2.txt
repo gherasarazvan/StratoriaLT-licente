@@ -1,9 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.56.0
+versiune=1.57.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.56.0.exe
-sha256=e60380fb8637441d2b2ee2baa4b72551840f4d4eb00d6e124880f28429242ca9
-marime=1902629
-noutati=Refulare Dn 110 (TXTLR110 / R110) si Dn 160 (TXTLR160 / R160), in panoul Retele - Canalizare: "PEID PE100 PN10 Dn = 110mm" / "Dn = 160mm" si "L = ...m", aliniat dupa conducta, ca la Dn 250 / Dn 315. Inlocuiesc TXTLREF (TRF).
-noutati=Sterge toate punctele (PCTSTERGTOT / STP) nu mai sterge chenarele de camin si liniile lor: chenarele CHENAR_CM_* nu mai sunt luate drept puncte.
-sig=MnOdyi7M8U2vt1oXWSkrXjRki-F3g7uNHy8FXuDuUAXhFH3lhmKxF-5FRVykBwnf22nDc4gQcff6bUzLRRdRMCtUHW6R0w0DcEQ2GSA9ft6JFQovV-CuFe2PxnPgbMGqa0TFiY_2-ay7boyPRYTAfzXEC7RNr7LkMxOmDviPaVc5MWNFkAHJhBMKohHzh0rFAK7iPvSmqiTohPwNWatWbLJF97XHzXV6rZ-KB0jXUb3DTRUs7XNNhGUO1GGiCwJKaHF3pxOPaW3IKQUADnp1-mTlWE16kevDhVnn9YOyMnQTkD_sKDU-BFGV-mQblytowEPJ7NTxuCwRFsXeFn_LOQ
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.57.0.exe
+sha256=3b41de4f9f79afbcc6a435b2f02a2458028d8417a1d4a5eca3da3a46f13bb5bb
+marime=1905441
+noutati=Biblioteca de simboluri (SIMBOLURI / SMB): caminele se deseneaza ca pe planurile topografice, cerc cu litera retelei - A apa, C canalizare, E electric, G gaze, T telecomunicatii, TF termoficare, AP apeduct.
+noutati=In desenele in care aceste simboluri erau deja inserate, blocurile se refac singure la deschidere si toate inserarile se actualizeaza.
+sig=gxzY8LCkIatgxnhNBmG-20KUV7ZW-t19X2yq03Q_eAsvl-wshA6sKFiCcp9GJ3DTTpUsy6jX-LinFPfx9aBws97iaBUj3lMot3HAmB6Oy_AT8qCshzLylontkOszRQF2BRqvXf-varXXi8M_JhIqupMstpflH8n5RZehThS5uG-PRn-iYM5cP3rvjojSJVoVLD96K-qx1PCeaD4yRK-1qZklVXZWuygDZ9VwJvOtXbbR-AxSgixWNM7jHPA44rlHa4BfjkFG1-p5UAuiUO1-sQfyYx53SIpMRhKSHDD3ijryak2PbArLnCW-hzhz1ky7YI355YhrUsbW56jyYSRcMQ
