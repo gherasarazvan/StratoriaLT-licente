@@ -1,12 +1,8 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.59.0
+versiune=1.60.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.59.0.exe
-sha256=89b264f1cc8a5e8350aa96ff11ef6514058381ed58dfb0d5c9c28cdd689ebb02
-marime=1923739
-noutati=Chenarele de camin (INSCM2 / CAMINREF) nu mai sunt blocuri CHENAR_CM_*: sunt polilinie + texte grupate si se reajusteaza singure cand schimbi un text (CR recalculat).
-noutati=FITCMTOATE transforma blocurile vechi CHENAR_CM_* in chenare fara bloc.
-noutati=Simbolul Nord1 nu mai e oglindit; toate simbolurile verificate fata de modele.
-noutati=La importul punctelor, cand alegi Est pe coloana lui Nord, Nord trece singur pe coloana veche a lui Est (si invers).
-noutati=GRILAMODEL (GRM): grila de puncte din modelul 3D, cu pasul ales si cota interpolata din model (si optiunea Grila in COTAMODEL).
-sig=pMrA8KGXYR8W4rPs1u1re0_zkPulieAGiOSpi3iBOWF0Dks912VlU-G8FhMoSuaMgurTTqbttxgSoJY_b7oB91tSIGNidS73-ZFUjKHHSQ9_JYPx4bOMNW5_CyeoXqEo_1BxYo_q9elt_KCZOvzjLxo2GEfzu_EFUR87ajgklhRaLoC1GXBmc4M488g24-vwWxEJZjH78CJ5ouaBllxR-TzXj64hBxjQ7vnkvxBwbBQZliNZwL5k3Funa2dw7-B83Jt4YhXI1RDOLQD2LPd-EOKPKfmGVFL0ITXYJlOoGHYPzlyBEGUiKNVr2anb06SqHNDVsVCwG-gwmVa1pf9YGA
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.60.0.exe
+sha256=58583d1f27264746c03cdffa286bf7abc0d6bfb03e4330eb4f2d4e0164d0c937
+marime=1925785
+noutati=Conturul (polilinie inchisa) se alege si cand modelul 3D e deasupra lui: la MODEL3D, VOLUM, decupare model, GRILAMODEL si INTERP3D.
+sig=H6B5nC-P44NcNfaIuArm03tRJ3dJZ-rmwWcCRZqIC3MqiMWqUZ7Mr6AN_ieWZwbCF2BFKxk_ZYgctXNaZM6-F0YigpK8lGG2K7n6m41pzmyx9ZLrquK713bv46BA6CzJG532LYXPzOxWX39lDzuakHhhjLi_vg10_FkNgLljgRQ3BQfbTQY09hTH1vw1tyRwcZEQZzwJrGOcMBgjH53vdSuf5FLH9OEjAVzpxb2xFgFaojxK0QQ1AoNLnomYgb1AX6eC4XW2hRypXFuHw3Oelc1l6iOeYbYBsDSOTYu7oGHh2af1IKJvUHOPIfR2X8S4NFjaG5hahiZQinuOORUSNw
