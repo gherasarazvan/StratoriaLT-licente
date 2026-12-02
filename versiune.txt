@@ -1,9 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.55.0
+versiune=1.56.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.55.0.exe
-sha256=a72a0a38a9cb752473dfc97fc6e431eeafe024e045510cfff51c3f8f3e1ae453
-marime=1896539
-noutati=Text conducta de refulare (TXTLREF / TRF, panoul Retele - Canalizare): scrie langa conducta "PEID PE100 PN10" si "L = ...m", aliniat dupa conducta, exact ca Dn 250 / Dn 315. Primul rand se schimba din Setari - Camine si conducte.
-noutati=Din 1.54.0: la caminul de refulare (CAMINREF / CRF) scrii tu numele complet, fara CM, iar chenarul se ia dupa text.
-sig=tn8sUAM_1m-8cnnube_jNpRU8e-m8XnlYT_jTOwlM9DOJIUDXe5lgB9jgQtwGHgWDotjRmW_65TNLvtPpClSh46N20H3Ah2C72hjoVBOtR9p2PxP7uSayEb4KXYHynBntVvKv7WInb5DQqd8VzQE2OQhiDlAKJZfNND55i-q3D3F7YuqNbFEkhIWnVfHG-j2bcLsWmK09NuI9tpINrH81N36Kp6jSRs3DkCia6u_TplmbkUEdSpFOgkyzujnmVJeHvKWp6NYn5Z_VEqpS-hkJ5zj98BNlofW8k0y2DPUIZJraBt-MhfZ89kcQnrZAQq8O4kxB9YSV9pg3ft70nYYDA
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.56.0.exe
+sha256=e60380fb8637441d2b2ee2baa4b72551840f4d4eb00d6e124880f28429242ca9
+marime=1902629
+noutati=Refulare Dn 110 (TXTLR110 / R110) si Dn 160 (TXTLR160 / R160), in panoul Retele - Canalizare: "PEID PE100 PN10 Dn = 110mm" / "Dn = 160mm" si "L = ...m", aliniat dupa conducta, ca la Dn 250 / Dn 315. Inlocuiesc TXTLREF (TRF).
+noutati=Sterge toate punctele (PCTSTERGTOT / STP) nu mai sterge chenarele de camin si liniile lor: chenarele CHENAR_CM_* nu mai sunt luate drept puncte.
+sig=CIS_Xt_gEeFB-fNpC01HCjg8BeWfNbrxDsK6jPEg0UJpSh7ts6MIFb_On7j7PZmktsOccNVl-ZvF1zv-9R-KegyCao-dUEfwyW9TAQOS8rfBoIZvJLw9KIuBkgeLGbJoLwQtBgj_qCmd-5OW_tFThPEP9TFhVVrdQDBgiTG9aou2zeU3iK6G-fxogPc8U_8KDgchRwLJikTMbDw9WYQOEsgB_Cco8EqFMM5zegHq6xFlGK85pfyDCPvoqJlHqzQL6T3CPwOyl_uisFTF1gd7z_GHcqz4uLk44anQD61sSf0qJsmE2j2hcWE9LkSEFMDCdP09uZ6ad8iSrJ-Y5YJ2Jg
