@@ -1,12 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.59.0
+versiune=1.60.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.59.0.exe
-sha256=89b264f1cc8a5e8350aa96ff11ef6514058381ed58dfb0d5c9c28cdd689ebb02
-marime=1923739
-noutati=Chenarele de camin (INSCM2 / CAMINREF) nu mai sunt blocuri CHENAR_CM_*: sunt polilinie + texte grupate si se reajusteaza singure cand schimbi un text (CR recalculat).
-noutati=FITCMTOATE transforma blocurile vechi CHENAR_CM_* in chenare fara bloc.
-noutati=Simbolul Nord1 nu mai e oglindit; toate simbolurile verificate fata de modele.
-noutati=La importul punctelor, cand alegi Est pe coloana lui Nord, Nord trece singur pe coloana veche a lui Est (si invers).
-noutati=GRILAMODEL (GRM): grila de puncte din modelul 3D, cu pasul ales si cota interpolata din model (si optiunea Grila in COTAMODEL).
-sig=h8Q7juD0UZromnjIvGP4A-JUTgRMjsKbHmC77dr5aixECoIpFdMW2AlBciL1rUx_jmYweg7Zg0RJxEB4YVWrYbDresfHW6kKmko5jlDKvsv7Rfjc7iwo6F9aHB2sZH6F8_7qd8-vzQQSh9ikbOg89TaNvd-nWzMdb2WCZqGfOsZ4_W7GDVDooHszHYUNjDEzp9NG9huG04am89MoBE7epx9LMylibdVkwj0IQQUjxCWgm79dVXkdFoeAQ6kxQvS1yopOO5iY2HpUgDV8piWfP-ewWPxkzT9rlRqUCDyn-uK9kMUOnfkIYrYb8ZATBkV8mrUNa3YyCuw2l_db200JHg
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.60.0.exe
+sha256=ba7ee04b8e7596349f2c3e4986a632857d03cfa5f056ed33a7f0bcb8dadd383c
+marime=1813937
+noutati=Export polilinii in Excel (EXL) si in fisier (EXF): coloanele sunt Nr pct, X (Est), Y (Nord), Z si Cod; varfurile de pe puncte StratoriaLT iau numarul si codul punctului.
+noutati=Conversii: butonul "In 3D / 2D" are in lista si conversiile in 2D (la cota aleasa si la cota 0).
+noutati=Scoase din program: exportul detaliat de polilinii (EXD) si comenzile din grupul Blocuri (IBL, RBL, NBL, NRB, ABL); in Utile ramane Inserare multipla de-a lungul traseelor.
+sig=jVgltzEW83YH1kKOWb07ewKJNLev26K4iXQwUPtns9NXbHrm1504VwOr5EBRgLsme5hM0uNh-A9OYqkXede10nRD8qyNUigu3hqGILyMBhiksdbgBL90eSK-6wdDt1aSheW9ZuGOLr_RFMWw_g60HNTZkE3yXdibX7qt13Kszn1RvR43xf9OepapTcc-NrLMJSgg98DqqKLBGX6E4Wb26dRL-okksbgr0CPkpJOj6Hl3GvLd0fQPqjGnnXoqsa7SB6l1hbjAw-X_dWPJUEYXwwOzg4lBTUa2qzUySaBSivjzybsOo_bQWFxVRpz8ZGUVeiPHHFXgqfXiLJ1-lADjvg
