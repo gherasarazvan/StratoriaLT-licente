@@ -2,10 +2,10 @@ STRATORIALT-VERSIUNE-1
 versiune=1.59.0
 data=20261202
 url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.59.0.exe
-sha256=318d073b962e3c9dce9a5f70280ca6760c883977497bcdac8edc368da8ad947d
-marime=1921247
+sha256=89b264f1cc8a5e8350aa96ff11ef6514058381ed58dfb0d5c9c28cdd689ebb02
+marime=1923739
 noutati=Chenarele de camin (INSCM2 / CAMINREF) nu mai sunt blocuri CHENAR_CM_*: sunt polilinie + texte grupate si se reajusteaza singure cand schimbi un text (CR recalculat).
 noutati=FITCMTOATE transforma blocurile vechi CHENAR_CM_* in chenare fara bloc.
 noutati=Simbolul Nord1 nu mai e oglindit; toate simbolurile verificate fata de modele.
 noutati=La importul punctelor, cand alegi Est pe coloana lui Nord, Nord trece singur pe coloana veche a lui Est (si invers).
-sig=kv0rPVRYr5EgHrc6HYzk5QaSWQG2AEZBqN6NsovJR-9pV25dAgpqjjzU1P83zSO0EruWNxCoSyX7-g_lSTNLEQy97VFGqjDdSr6eR3yWapbHhTz9DEW6TG4fWNXsrCf1LDmAOnr1EniMWCuA0Qay48BiYSVFVYHquJZbZfWg38Egh86lRD3bToDU66ppD0i9qSpex63I2eHyc3CqnQH4ySW_TCPPbBForC0bXmYhMyEDk029h7-MNmLltbaUQbJo2MjFYCzSpXZ95GA6x4FstXstQTlqFTvjDVuAljPsznM72sO8ZHOYhhGExhFXz6LGvZJv3yuNNVpfVu0BoM9ydw
+noutati=GRILAMODEL (GRM): grila de puncte din modelul 3D, cu pasul ales si cota interpolata din model (si optiunea Grila in COTAMODEL).
