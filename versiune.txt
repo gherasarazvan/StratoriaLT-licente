@@ -1,9 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.53.0
+versiune=1.54.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.53.0.exe
-sha256=65db9f134953f789234ee16432e4fab75dff34af7f9b02d8c76332aa60b7f48b
-marime=1889655
-noutati=Camin de refulare (CAMINREF / CRF, panoul Retele - Camin): click unde pui caminul, click pe conducta ca sa se alinieze dupa ea (ca TORIENT; sau Puncte / Unghi), apoi chenar doar cu CM si numele caminului, ca la Chenar nou.
-noutati=Simbolul caminului de refulare are marimea reala, 1 x 1 m (patrat cu cercul inscris), pe stratul Camin vizitare; e si in SIMBOLURI (SMB), la Apa si canalizare (blocul STLT_S_CAMIN_REFULARE).
-sig=uavb63qvnk_-sdrXTqxKqE04lPYNe8cMkw5timHuixq7Or1-sMIiRxh933VupdJuVdf-ArBVfxZOjzlavqCgFrMffkq8M7PfeUIu9bQckHt1Mkzpdj71ulI2WTFpsfafCkLIpkhj7TcK1OHLpV6kKvb_SM-XF9rhBZIxoLkNY2MfJVFAkBQBIx34Uuy1dtXgD4wtfBFFUihkNktLNnOZEfGIMfFIFhXhi3K1rJnxOQRxMSduU-A1g3hRhqXT6kmb_VHBIEqXuS7hMYFJWobZZc_AuOYBPl3RaPtNOVMEawBEbese3TKrD-HNE-G0I8LZf0fVmtuWd0QDA2oXFMyOpw
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.54.0.exe
+sha256=ec74cd3b024cf5da30e5b937475a4967ee7a38585b975b38cba19832fd856eed
+marime=1891220
+noutati=Camin de refulare (CAMINREF / CRF): chenarul nu mai pune CM in fata - scrii tu numele complet al caminului, iar chenarul se ia singur dupa lungimea textului (si cand il schimbi cu dublu-click).
+noutati=Din 1.53.0: CAMINREF pune caminul de refulare (1 x 1 m, stratul Camin vizitare) cu click, il aliniaza dupa conducta (ca TORIENT) si ii scrie numele intr-un chenar; simbolul e si in SIMBOLURI, la Apa si canalizare.
+sig=ENPpjLjZR9bVegfDxWbp8JYRaRajqfz8xaoCf3W9LfCi3BfM0b8UuoshikLM-Q1sJYM72MVuXiIxEnb2D5JWmvmsQPfj7clgINwhvY2NQktFqT1fd0m_gW6Jebps9AxU4dgH9ybknm0fJQTEn2NFX0uZLxvtLCoEq6ZdlW8dlhMNHttqbl7xgy8etwXSOd8qrtztuAOGhusG2YvZO2H7eUztdLmjL_qqMFbqVkOPWtyHinHDK9Q_FuvJj6O7zewaP_w3DrecFIatNJPD0tCmS4ro1CRVe09ojt997ym8oC6WcgsGqd_4XfObElyuZoFnmT0yhFd-7kw9QdDnLcirig
