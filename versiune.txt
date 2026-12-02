@@ -1,10 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.58.0
+versiune=1.58.1
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.58.0.exe
-sha256=d7a15164f4028e87e33ef394f674f987b725d481f02b4127b7dc151a0c085566
-marime=1917349
-noutati=Biblioteca de simboluri (SIMBOLURI / SMB): 78 de simboluri au acum exact forma si dimensiunile din modelele DXF primite (stalpi, camine, hidranti, vane, fantani, foraje, arbori, borne, semafoare, roza vanturilor...), cu texte si hasuri pline.
-noutati=Borna kilometrica, borna hectometrica si numarul postal au atribut (valoarea se cere la inserare). Simboluri noi: stalp electric de linie, stalp iluminat si troleibuz, Gager, Pd.
-noutati=In desenele deja facute, blocurile STLT_S_* se refac singure la deschidere si inserarile existente se actualizeaza.
-sig=Px7kKDaZ_YMcbKchD6Kp25UXksMMjGAC5uxi34POZkrhF3DhhKcjYD1NlDs9bNylUlniVRDFerqk1-ilJalm6wFXoGuWW12xkWSEhTiGCPA091T0QcU9s0pgkq34A9K0qF9czjHd5T-XMbcj1ddUcheN7N76VTELrE6jqkPxtPvMSv5e4-DdEC6WszKHXjAIEodcMA537y6zLKLQ06N1MilMA0czRnJa-0Vs9m9KkQxdPSF5P7UfMheYwW_iMpyQ4P2IKHWzFZ4GtVVBg5DwNExxLWbaZoAroZkmHURm77qTY27HnT-jLpPlfdF-dPmWKjR7Vxf63D67ss7H_J4eFA
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.58.1.exe
+sha256=a9ece2a7b765b01580bc1817bd2fe02d11df36ae6c55680d1c132bf99559b982
+marime=1918341
+noutati=Corectura: in 1.58.0 AutoCAD se putea inchide la deschiderea desenului (refacerea simbolurilor cu text). Acum textele simbolurilor se pun direct in pozitia din model.
+noutati=Oprire de urgenta a refacerii automate a simbolurilor: fisierul gol %APPDATA%\StratoriaLT\fara-simboluri.txt (sau Setari - Coordonate si simboluri).
+sig=bJcCR3Tk43-j6Qx29rxrSLMvPLxYs8suB---Ge_f82aTsV4PfYiX7jMDAEkigmscrCXPIXykJoZhU7yBRX1JH3SWWcP4MXODh6pJJRI8_tk4AaJbMJE5FXom-Y43tBR5gvFRM_SULWrqe_klnzZP5tkTXAwBdi6AFyiqWaTbBoj_ku6B5Fki2U4AKNhxZvkO8gFZE8xQuE-SL853VYQUKB13YddzVivTinS28AWsOPdvrrNaPqJAFInLMTWfISwbxqMQRWz-UmEyhhO1Z-Vhhym9B6LsbM33diDDnsn9TgIxH2k5AJc17P9j36ur24jd_Mg7QzZn4cWXa0DTPMQxCw
