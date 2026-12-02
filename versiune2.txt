@@ -1,9 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.58.1
+versiune=1.59.0
 data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.58.1.exe
-sha256=a9ece2a7b765b01580bc1817bd2fe02d11df36ae6c55680d1c132bf99559b982
-marime=1918341
-noutati=Corectura: in 1.58.0 AutoCAD se putea inchide la deschiderea desenului (refacerea simbolurilor cu text). Acum textele simbolurilor se pun direct in pozitia din model.
-noutati=Oprire de urgenta a refacerii automate a simbolurilor: fisierul gol %APPDATA%\StratoriaLT\fara-simboluri.txt (sau Setari - Coordonate si simboluri).
-sig=ROPGaL8r7qhrkOStE6m3ZB9S4d1T4Q5Bk3_sDqMEkKpDNdgttdzvXOxopR_gQQiC3_zUw84K1YBpSmcWWX2bjqnZZRa1UAvuMj-PHZcYp1VZTlfpLqiTmiT5TZ-o2ACuZgu6LiLC2p8l9K_hkC0vHNlekFBeLTnBzZOTl-J6Dx188t04ThcDH1bFgVKQ-QjV-_ON1QwAfSxYrQB9a065nGsmI3yaiMBl-ggeMImQvpRBQPlJ-KGLV3g4EN6jmOz7qcPwCngEwGwo1Zm3wQ-1i_jQevcOaeGRXA4RLnmsPsBKDxCK1lsrZVXlAIl58vIxs-Gw-bElU8cj4AZE7z_VnA
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.59.0.exe
+sha256=f7a1faf0996347603ed15be52dfa8375a8d1e90e7d6f19df529212c2bd4fc96e
+marime=1920667
+noutati=Chenarele de camin (INSCM2 / CAMINREF) nu mai sunt blocuri CHENAR_CM_*: sunt polilinie + texte grupate si se reajusteaza singure cand schimbi un text (CR recalculat).
+noutati=FITCMTOATE transforma blocurile vechi CHENAR_CM_* in chenare fara bloc.
+noutati=Simbolul Nord1 nu mai e oglindit; toate simbolurile verificate fata de modele.
+sig=n5dVTPJIO8sd5qp9D9sDX_G5sH0veHPUrTe0b0HMFv8vC0hDNewriWKYkh6Y_DRKpH7LBlzUfzIA6P_aoSJxSdHrSuViQa3MLVuZtGDJqvDCnJOPJvbqMZJCzG6wFSaCeN470RlwcYibdq-hC-WLuvPgUjhNlF52AM-Q9uGMQndMNudmox54W2_98wu4JCRR4LHv0PULv2pn0GEeTbWs2MQ86unWr2iUM6eEmSVGjb1KlcJTdmRSozo2AB33EyD7C0yHaS1EGnF8WvY2loMH5B_v-XqYVVyfz3ihtMQq8mQmakNJtxfRYuu7EJ1fpYE9rz7Z5ruVcGNdgLE-j5ScgQ
