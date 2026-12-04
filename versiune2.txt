@@ -1,11 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.62.0
-data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.62.0.exe
-sha256=46910f9799c5659e891653eedc9c6f05a3cd6ba8f1721d365fbea0bf0d1c6978
-marime=5951929
-noutati=COTARE (CTR): doar lungimile laturilor; fereastra cu doua variante: Automat sau aspectul ales (stil, zecimale, inaltime, sufix m), cu previzualizare
-noutati=DTS / DTL: numele si suprafata loturilor stau in intregime in lot (orizontal, in lungul loturilor inguste, pe un rand sau micsorat), la fel la toate loturile
-noutati=FITCMTOATE (FCT): reajusteaza si chenarele caminelor de refulare si le numara separat
-noutati=Scoasa comanda SUPLEGARE (LSU); RSU leaga in continuare textele singur
-sig=WPFKXZxfkaU0TLaRMJHGw-XqKTJaRpeESk3haI9_Ip6TvnBulGyaoqGMXtAU8eRB_QGoe5nkq2EZdREx63xHQMcvwSgZiwClUy4qzk0HC8Hr-82Evi4SBSD0n5luxpuAPbvUtYC3i1fg1HbQDj16KZUAS1Wit_V-8OXeo393Rsh6hgctrL_OEzYWq7T7TAlonQOJVLLH2TAsTH8XjnMlkgEGju2SvAp6CF78TJCR9SApNAUty-0Q2vjR_FKvKCt5U2--cJnhigfGw2iXwdHxFZNe08N6ZcyS2UkcKCWFv99Wp_fVvSukae6r4EuUzTdkm6jpNk4c05lcdR6p2IOeVg
+versiune=1.63.0
+data=20261204
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.63.0.exe
+sha256=d8126b7098d97f7f319d022ac68d93b7d5330be16a986699ae8abff5137ed374
+marime=6042342
+noutati=KMLDRONA (KMD, panoul Harti): KML pentru drona (DJI Pilot 2), doar conturul: un Placemark cu un singur Polygon simplu, fara punct de eticheta, stiluri sau descriere
+noutati=Implicit cate un fisier pe contur, numit dupa textul din interior (de ex. CS1.kml); optiunea Unul = toate intr-un fisier
+noutati=In DJI Pilot 2: Flight Route - Import (KMZ/KML), misiune Area/Mapping
+sig=sjE1FCzwOkJzkS3Wvh34KVrb18eSiOQ8YvNk7yLYm_dVT1LSM1hda99A1rqUrhLy91iCkwHqkhZy-wnhDbe1qbML6u3YOaiqV5fjI34EvDyKosmoAhkap8DEqOSp8DKxwgo-yzSr2cBo5dkwtdcR2fE2qAZWrvy6J3j1cerE2TKH2IpcV2fhl7qnMACra5cXf-kG-ZZlW0gq41BM0H2xoz8bIvqg6jb0uJCFamQGpMMz73WC_AXn1iSgDpJGU2nBmriorqvEDHgNpcCmcgHbYLjq450LcmGDBN5nVxRt1FTCCdGfgYX6FfuVrS9dkcHslyVIZoftVUFEkQFoSN-44w
