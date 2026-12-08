@@ -1,10 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.64.0
+versiune=1.65.0
 data=20261208
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.64.0.exe
-sha256=8aa6b1c55d601a9a964955b742b51603882a74a7e2274d39d93db9e14cb598aa
-marime=6042367
-noutati=Ribbonul StratoriaLT incape pe ecran: doar comenzile principale au butoane mari, restul mici cate trei unul sub altul
-noutati=Butoane cu lista noi: Cartus, KMZ / KML, Imagini si Setari (Setari, Licenta, Font texte, Reincarca); Activ, Ghid si Actualizare raman la vedere
-noutati=KMLDRONA (KMD): KML pentru drona (DJI Pilot 2), doar conturul, un poligon simplu pe fiecare contur
-sig=AJ8VgoOLYVU0nGgGZsWz0SeNd6Zxvf88-iLhvwjt1kiPJemvZtdeBtw2SFkuk2_rEEjYW-ULSRIUc8WiA3Qme43zhGGr9YI_HL9VkYRPg2nD0a4_nEIaVl5bOqRnw6iBVr7qWMjweKymwVpGaCpWgN1G2be0DqsvfZEqLkPHmaES5KiAVwY7LBW4u2OdE6xOyD5p2j7arsd5JGovLbahGoTHMUOIlzqjCrlLaimB7OCeTY3uWQGKNFaaSLGhoFDw-aKH853a9JSFswCxKkqXhR-rg7s_tPTXWOrG513tWfQxbsef4YbxmvrAKwI0s6hr5P9fWD5U4dbrVsa8e8t-mw
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.65.0.exe
+sha256=45c3169dda942f735247e8b1c35e6d8fea1d1f2bb1f47507c6e24f24ae7058ba
+marime=6056873
+noutati=Raportarea punctelor mult mai rapida: aranjarea etichetelor si desenarea se fac in plugin, intr-un singur pas, cu aceleasi pozitii ca inainte
+noutati=Bara de progres la orice raportare, oricate puncte, pe toate etapele; la final se afiseaza timpul
+noutati=Volume: triunghiurile calculului se deseneaza in model ca un singur bloc (STLT_VOLUM_3D)
+sig=jUGOJ89crhy3XPN8PryZWhgjyIy33sarWgQr1t9e4OvmTenZ907y1He_l3NzM0VlTZx1TOUedktgQ3N5AK1xrMxRFfh2hO3LVfVVPw9UIHUcnePcYmi97-S3aB6GHfB5DDi2wWIDmnvjxM35Cen-0J7NLMXKg5UGJpF9dqeGBfTK2ZK-smvuVkNm3tBUwiAjaCMops5bwWH4Vx_SlD50TvzFx6ET-6CAytQX_HMKDhdPmSUm2BQQ3oCe-RrqH6S4N5GZn8AfF8qabuFUVR_73gZ4Go5MbZqiiSyNRV7HQGlFyZZgkAws4Tc8fvdRWlGhUF6jDmEy-s314U9u3vUBrg
