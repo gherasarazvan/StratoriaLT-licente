@@ -1,11 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.62.0
-data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.62.0.exe
-sha256=46910f9799c5659e891653eedc9c6f05a3cd6ba8f1721d365fbea0bf0d1c6978
-marime=5951929
-noutati=COTARE (CTR): doar lungimile laturilor; fereastra cu doua variante: Automat sau aspectul ales (stil, zecimale, inaltime, sufix m), cu previzualizare
-noutati=DTS / DTL: numele si suprafata loturilor stau in intregime in lot (orizontal, in lungul loturilor inguste, pe un rand sau micsorat), la fel la toate loturile
-noutati=FITCMTOATE (FCT): reajusteaza si chenarele caminelor de refulare si le numara separat
-noutati=Scoasa comanda SUPLEGARE (LSU); RSU leaga in continuare textele singur
-sig=WPFKXZxfkaU0TLaRMJHGw-XqKTJaRpeESk3haI9_Ip6TvnBulGyaoqGMXtAU8eRB_QGoe5nkq2EZdREx63xHQMcvwSgZiwClUy4qzk0HC8Hr-82Evi4SBSD0n5luxpuAPbvUtYC3i1fg1HbQDj16KZUAS1Wit_V-8OXeo393Rsh6hgctrL_OEzYWq7T7TAlonQOJVLLH2TAsTH8XjnMlkgEGju2SvAp6CF78TJCR9SApNAUty-0Q2vjR_FKvKCt5U2--cJnhigfGw2iXwdHxFZNe08N6ZcyS2UkcKCWFv99Wp_fVvSukae6r4EuUzTdkm6jpNk4c05lcdR6p2IOeVg
+versiune=1.64.0
+data=20261208
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.64.0.exe
+sha256=8aa6b1c55d601a9a964955b742b51603882a74a7e2274d39d93db9e14cb598aa
+marime=6042367
+noutati=Ribbonul StratoriaLT incape pe ecran: doar comenzile principale au butoane mari, restul mici cate trei unul sub altul
+noutati=Butoane cu lista noi: Cartus, KMZ / KML, Imagini si Setari (Setari, Licenta, Font texte, Reincarca); Activ, Ghid si Actualizare raman la vedere
+noutati=KMLDRONA (KMD): KML pentru drona (DJI Pilot 2), doar conturul, un poligon simplu pe fiecare contur
+sig=ohiCk2YTLyUhZWjHOt33SAHYLl4TDVfIYfsgwjGF33KxMf9PS5De1ls6yeTZseAgojtJUxsivVnnmxfAWgAboT4Fn7G73_Eatf8o1fgAXnaMgyoc0l7-DEG_pGSemfeEjpBVwsyDGB6PA4604ipfD9hjjt_ICICLXd_qrdLG9_myBBSGBMNL7VfADcoxBrGBf3oZzN9YYY8bq_5zwCDpzV6ZbUktTkl1Ma0Aj3v8cBKJLg510fTTbqeYTVtynL4EN8R7mkJhGEC7TSXy1MgNR4A2xe6qNhMVHi41mSxfC1TOFLMwcRj30GpYL_Bykh2ESQMPZKGKWPboORefEm6MhA

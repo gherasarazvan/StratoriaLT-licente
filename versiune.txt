@@ -1,12 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.59.0
-data=20261202
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.59.0.exe
-sha256=89b264f1cc8a5e8350aa96ff11ef6514058381ed58dfb0d5c9c28cdd689ebb02
-marime=1923739
-noutati=Chenarele de camin (INSCM2 / CAMINREF) nu mai sunt blocuri CHENAR_CM_*: sunt polilinie + texte grupate si se reajusteaza singure cand schimbi un text (CR recalculat).
-noutati=FITCMTOATE transforma blocurile vechi CHENAR_CM_* in chenare fara bloc.
-noutati=Simbolul Nord1 nu mai e oglindit; toate simbolurile verificate fata de modele.
-noutati=La importul punctelor, cand alegi Est pe coloana lui Nord, Nord trece singur pe coloana veche a lui Est (si invers).
-noutati=GRILAMODEL (GRM): grila de puncte din modelul 3D, cu pasul ales si cota interpolata din model (si optiunea Grila in COTAMODEL).
-sig=pMrA8KGXYR8W4rPs1u1re0_zkPulieAGiOSpi3iBOWF0Dks912VlU-G8FhMoSuaMgurTTqbttxgSoJY_b7oB91tSIGNidS73-ZFUjKHHSQ9_JYPx4bOMNW5_CyeoXqEo_1BxYo_q9elt_KCZOvzjLxo2GEfzu_EFUR87ajgklhRaLoC1GXBmc4M488g24-vwWxEJZjH78CJ5ouaBllxR-TzXj64hBxjQ7vnkvxBwbBQZliNZwL5k3Funa2dw7-B83Jt4YhXI1RDOLQD2LPd-EOKPKfmGVFL0ITXYJlOoGHYPzlyBEGUiKNVr2anb06SqHNDVsVCwG-gwmVa1pf9YGA
+versiune=1.64.0
+data=20261208
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.64.0.exe
+sha256=8aa6b1c55d601a9a964955b742b51603882a74a7e2274d39d93db9e14cb598aa
+marime=6042367
+noutati=Ribbonul StratoriaLT incape pe ecran: doar comenzile principale au butoane mari, restul mici cate trei unul sub altul
+noutati=Butoane cu lista noi: Cartus, KMZ / KML, Imagini si Setari (Setari, Licenta, Font texte, Reincarca); Activ, Ghid si Actualizare raman la vedere
+noutati=KMLDRONA (KMD): KML pentru drona (DJI Pilot 2), doar conturul, un poligon simplu pe fiecare contur
+sig=AJ8VgoOLYVU0nGgGZsWz0SeNd6Zxvf88-iLhvwjt1kiPJemvZtdeBtw2SFkuk2_rEEjYW-ULSRIUc8WiA3Qme43zhGGr9YI_HL9VkYRPg2nD0a4_nEIaVl5bOqRnw6iBVr7qWMjweKymwVpGaCpWgN1G2be0DqsvfZEqLkPHmaES5KiAVwY7LBW4u2OdE6xOyD5p2j7arsd5JGovLbahGoTHMUOIlzqjCrlLaimB7OCeTY3uWQGKNFaaSLGhoFDw-aKH853a9JSFswCxKkqXhR-rg7s_tPTXWOrG513tWfQxbsef4YbxmvrAKwI0s6hr5P9fWD5U4dbrVsa8e8t-mw
