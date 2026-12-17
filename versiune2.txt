@@ -1,8 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.68.0
+versiune=1.69.0
 data=20261217
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.68.0.exe
-sha256=993e4da24380ab37c98c40ce3ea1b92555fd283ac5ef2f7e5bad949539df6007
-marime=6132921
-noutati=Imbunatatiri interne de fiabilitate si protectie. Pentru licentele valide nimic nu se schimba in folosire.
-sig=XehCgZ0o-362k_wuJHtzq8GJ95QLtungot6iWUf2NyVaaEwOueyOX9eYlb5GUSe0pKpSex7rS9a54z1YU_mPKiSuiIVL_YyFAcr5nkEBXtWuvA6jO1_JjY0CIk23tvc57BdF9Ct85nOeTG2gbITQ5SmhAkLgp-9Tu1eERzvFH3D11kGD7rIUQKBI--VzYPES-j8TRF3tBktOszmapyjmrBWq1GFqtj7kgQf3yY63MHegceAtFqmuOOw8-bzq7WRf83MRQSqfMONDhtWu0b6VkfPzWUPtu11pquOcuANg0a5d8CyQ-FXRO1BM7t6BqirqrYjlndoWSXFFb9EbaCIk-A
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.69.0.exe
+sha256=4bd2e874f85daec91f9e48374a2f7626c031471a3341fc916bda9e999ecf13f0
+marime=6128479
+noutati=CAROIAJ mai simplu: click pe un contur inchis si caroiajul se face in interiorul lui, sau Enter si dai tu colturile zonei pana la Enter
+noutati=Daca dai click pe ceva ce nu e contur inchis, trece singur in modul da colturile pornind din acel punct; scara se ia din desen
+sig=mEudTiCzMolvXkpKSrCvqY9yvS4WP9HKd8qam-aOrNTk8NUK0t5BwbxPshuLctY0-pKqbSAuZKeWU_VQIMZz0V7OnrIEinDuPBaERnN6olF7Jrwxht3exNZQgQLVOrM77cikQ27Ei98zt1k9v-YH4h8jLmKEGz8LVH8k2D_xDxM1h8FYpJ0jLM9XtNxOS88LubWh8Kj0o_Vz5yLGQTXkpT6XPdYKB-1qaakjihSGnoFv9-rWoynxIVZOyQpaEioLQ3pwfF36IJB5eevkISvKuLQiDPWtACj26UIQy9RmAtHy16I66EttxgA3NhqLJGyzWamkgCAEMWQZoKsas8GmoA
