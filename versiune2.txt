@@ -1,10 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.65.0
-data=20261208
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.65.0.exe
-sha256=45c3169dda942f735247e8b1c35e6d8fea1d1f2bb1f47507c6e24f24ae7058ba
-marime=6056873
-noutati=Raportarea punctelor mult mai rapida: aranjarea etichetelor si desenarea se fac in plugin, intr-un singur pas, cu aceleasi pozitii ca inainte
-noutati=Bara de progres la orice raportare, oricate puncte, pe toate etapele; la final se afiseaza timpul
-noutati=Volume: triunghiurile calculului se deseneaza in model ca un singur bloc (STLT_VOLUM_3D)
-sig=wxjCa62ROtKe2nJGYcvFm4q2mNH9EXexzh-AudtuG32VuxsWr9yJ-6LkPBCSo98zVnwTPMu-kbqZ9ZBttEfLDRBBWpQaXjZjXXbI3TEOgFi0V6RP6ixF2KVO4f-InxFE5viLMrKN-8o71_jDRwQcQiRAMAIfiZ7jWYjRcXnEcnFMMFIyRsT2zcK0fLWeqy9XtXjRP5u7yK60TpeyZL0BlV_SfxubTweITdom5sbm_WvFNkToCfymXjULlXZwZmIQnjIrHlMUgjWtlv7Z9mWwfjPvzQntVT-oLfQ5DGfNuqal9olJK4BZ51Tl2rYK0ugDz465yrX2LpayvMl46CsP8w
+versiune=1.66.0
+data=20261217
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.66.0.exe
+sha256=762c5d5798996efd6ca512107d10cc1171e38ca45e8e0c1169f3774b7f978da7
+marime=5971132
+noutati=Conturul se alege si cand modelul 3D e peste el: click pe linia conturului gaseste polilinia inchisa chiar daca fetele modelului sunt deasupra
+noutati=Merge la MODEL3D, VOLUM, decuparea modelului, GRILAMODEL / COTAMODEL Grila si INTERP3D
+sig=oF8BF9rGtlkXZ1HGoHwgyOXq5Nt6y88ChTSDAnCGBREU2CvwGWT9vMBWs6HiuqJiGX0hM8W3Eu-rwaHUzqM-kM0gNdImEFqhf6IjABvKr3uBAVhl_1H1tNhvZbsHKVtE7unWDTsTGFesW7lhJvEWTcVz5u73R23H7WxXcpkKh6LjejS8JFqqKyMpy3M6EeWmfXTGTlZLsstOXfVvJ2UFATc_jRRlcNKaYwukKpGe6H_i5qZ7khIaqFROhAEsSuaVDYo9ir0pO0olkuBpP_qDF50tCE768UFUpX9P2uVvpCbI-v5j4npH8W37ScI6VEXS9eVxkHUAJPfw1n6svyha7w
