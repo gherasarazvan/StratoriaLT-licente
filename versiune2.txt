@@ -1,9 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.71.0
+versiune=1.72.0
 data=20261218
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.71.0.exe
-sha256=84b752b508fb0f21f4a8d211344cb4ba6766778eb630c5e01212a4da1f706af4
-marime=6146973
-noutati=COTCAM (Cotare camere): click pe conturul unei camere sau in interiorul ei si fiecare latura primeste o cota pe interiorul camerei, langa perete, cu 2 zecimale; T schimba textul, D distanta fata de perete
-noutati=Comanda RELEVEU din schita (cu prompt pentru AI) a fost scoasa
-sig=czG7dQS3qM4eSmo681IeM44rjpzxEPoh8GNRZ2OBpZgb10UNoDPyZxSYvzdefeRxnYC0FnIcUFBWAmf_Am_NpZcJJjVrGzBFwAK4GG2_i9J6F_aXDAvZloA3Gdbil8iBxIAcFCgjsVz75Oh_yxLQTnDuTexmN4fVyOfoCoC8ajcs02ilvYcHSKvaYy_EPGzM2Ht9OghIf-JdPBN0z-cy8-ZP-SWA5nYAEUQtbyAQJx9ovHWSfqUyGbA6JCVqEY9haR39lOJpwiT0ojg9hNWXqFrICgqrO5vSbMyD7aWtuORHfMmNUoR2FUiHqAcQs2NboIYzw2rdqMJLbHJTHBjuFQ
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.72.0.exe
+sha256=d03449d77e76abc621d77a899c5846248945e1125bece6e1a7413aeb2f6a61d3
+marime=6153699
+noutati=COTCAM (Cotare camere) are butonul lui in panoul Planse, separat de procesul-verbal de vecinatate
+noutati=Cotele camerelor se fac la scara desenului; daca desenul nu are scara, COTCAM o cere, iar S (Scara) o schimba si reface cotele
+noutati=Doua laturi egale fata in fata (pereti opusi) primesc o singura cota
+sig=yX7NAx7Ez9oRZOUQW1wT9ouqO5g37shayRWNPeqTzqdFdpqvuKQr_aPxeZx5N0FYHy5_eyCFQjgBbyIYojewiFqfG6o9OonqbLqJHsZVq3v7WvUoDk-sxr1vnADh7wD3gFVOvYfr66AM5e1eLoEuM89uIufCaRunwMsUKtfaXBsmOOFfCkkFMffILb_Ie4dzdOYr5ah-McNCDsyNG-Diz4sExDPjDCqbFBxxqrQy-sX-IXMmzWlteHXE1iBvjQ2oHUJv7WDgvAVlrtUwquHr7qbMXxwXnjjNeJMkalfe0XgMj0IKZYsS1QizWJMAMIqTxutc2wZm3a2tEaL9up17gA
