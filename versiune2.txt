@@ -1,10 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.73.0
+versiune=1.74.0
 data=20261218
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.73.0.exe
-sha256=ed1d2e53dfb6595ed7cff2afb7f561b92f6964855794697f3cca782f2f661a0e
-marime=6148302
-noutati=COTCAM: cotele nu mai au liniile perpendiculare pe perete; sagetile stau exact in capetele laturii si nu ies in afara lor
-noutati=Desenele facute cu versiunile anterioare se actualizeaza singure la urmatorul COTCAM
-noutati=Panoul Planse: Cotare camere e buton mare; Vecini si Proces-verbal de vecinatate sunt in lista Vecini
-sig=Rg6rqSWEVqG208d5HGSnYeNzjvqtkGq4bB6xvnj0diDKm1gsnHExBFu7kxnfT_fkAEuJGYcJclZFJT767c-BXLOouVT5PuTfzE3Sb5ebw6tsWIBA-JiEpcYzBDdFtWOLiMbEgdSgnU91eMkj9Erwx6cmH4EUHlR3By9hivSUmGitRa7Sph7d5wpWOjSu7CsCtaB1AYV8o_nd1hqvJBfDYfZlZe0s7R9FSBAFbwGl1vleII2HOJcvu7oCzBsUAs0visETWHcb4cI3hztL7Maeu17VKprV5k2g7Ep5VvzHC8pyQd_BWGBxfVbJanGJj91PEBnikEE5J5TyW0PvQ9uu6g
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.74.0.exe
+sha256=fada62e478e366d287bb187f41598f2ce3cfbfdb71233c1ddc20e113c5cc2f13
+marime=6163612
+noutati=SIMBOLURI: blocurile tale apar in grupa Simbolurile mele; cu Pastreaza le ai in toate desenele
+noutati=PCTASCUND (Ascunde toate punctele): ascunde dintr-un click toate punctele, fara sa le stearga; PCTARAT le arata din nou
+sig=H5RorDflOzFf3s9zFeXJhNCO0At8PUV6I1-7fyTfX4Wsfn5_s8GfOglCT8z2bdF_HhufYnUHQOCH7hMKo8PstLQ0GAAJ-VEywvd5F0fWYXhrpRcxlUQtuzthnBi6euwYd6QAwR0F5jRlRUEeOOPqPR5GtaOLnu64nmJ98dttfixfLEMFqtg5JnrmhNrNCRgKaluw1m4qN5P3GKybJwqu3ZwZB2yfSme4QgfEKXQbtEcn8yckBYxqjHN4pdypwCUsuEvVFb1FdwSWRRSH3_oplQOWEwHjM6IGHeudn1eWL4O2p2N5D93SOIqpqP16aKCPyO-lH4hZtHZXOLw38E48rA
