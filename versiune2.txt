@@ -1,9 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.78.0
+versiune=1.79.0
 data=20261218
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.78.0.exe
-sha256=3d7904b35e3363f6507ad22e587f34da93e0178aeeb0dadbf9f050205a72dd5b
-marime=6323528
-noutati=Numerotare CRP si CA (grupul Bransament din Retele): chenar cu linie ca la camine, CRP_01, CA_01..., numarul creste singur
-noutati=NRCAD: in parcele, numerele cadastrale (de ex. 414155) devin Nr. cad. 414155, rotite frumos dupa parcela
-sig=U6UOS7sQOc6AFAWkuq7Y0J_hB4_6psg1ySI6Peve6ESxKZwfyeorXs9sMLO4nG-UuLiSecXm5No8o_mR5RlG1JcJQrFXjLi99NbGJkhDm6xpsDwAc6FZ5xv4HaBgzOJu1XnIwnPCb5EnkwAyF1QMJHWiAEHPT6Td7vqZ3bwiPz24b8VFDN7gsMvhw9iOcD-n4dahFFmyKMFM6vfhnVCR_mXPasOHNCB2LGwWo_NUY25lz36iqcQ9FRD73NC3eW-K_ksv1_WaeD5wYiC9xoK4bTcnjkvBMHfDVl9YYY92a7kUuhljO2RcD7mrIVzSr76AnO6t9sGNeLvjhmPj_srvTQ
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.79.0.exe
+sha256=d5ffe807848f300e716089569568106ca82de4ff5203b1afd4296122699cc34c
+marime=6315183
+noutati=Reparatie: ORTOFOTO si bara de progres mergeau din nou pe AutoCAD 2025 si 2027 (nu se mai opresc cu eroarea Dispose)
+noutati=NRCRP / NRCA: punctele se dau liber, fara agatare automata
+sig=M2yARzdtKRozTb5d83lZmXKdmP0VPtMnDlQmJuj5iXWXXHveu2w00GX9VbwSLmVpM9JVW9d1m4I-7EkcaCFlY7fXgoirh-jDLi7nB4vQgak75Cj-8pmobNqPV1Uz4KkRgnGg_yvCpQUVgdou1_i2RfKmR_Csq_Wb6wd0Ny1lZ-ORIP92v9vzPpABhlh4wa8Wp2owuVaIOne8v5NsYuRHvmsK6soY8vtXTdSmc819gkNEumtljwoBY1hLHD9S0Bravu82qHOal5i92TTOwZtoBm5golUfPWToYD2-GNCpqxjJGcvnx8ridbr3fYcWPqVtAWkKJI_hS6AVCcImziZYeg
