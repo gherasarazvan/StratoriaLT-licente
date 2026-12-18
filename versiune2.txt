@@ -1,9 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.74.0
+versiune=1.75.0
 data=20261218
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.74.0.exe
-sha256=fada62e478e366d287bb187f41598f2ce3cfbfdb71233c1ddc20e113c5cc2f13
-marime=6163612
-noutati=SIMBOLURI: blocurile tale apar in grupa Simbolurile mele; cu Pastreaza le ai in toate desenele
-noutati=PCTASCUND (Ascunde toate punctele): ascunde dintr-un click toate punctele, fara sa le stearga; PCTARAT le arata din nou
-sig=H5RorDflOzFf3s9zFeXJhNCO0At8PUV6I1-7fyTfX4Wsfn5_s8GfOglCT8z2bdF_HhufYnUHQOCH7hMKo8PstLQ0GAAJ-VEywvd5F0fWYXhrpRcxlUQtuzthnBi6euwYd6QAwR0F5jRlRUEeOOPqPR5GtaOLnu64nmJ98dttfixfLEMFqtg5JnrmhNrNCRgKaluw1m4qN5P3GKybJwqu3ZwZB2yfSme4QgfEKXQbtEcn8yckBYxqjHN4pdypwCUsuEvVFb1FdwSWRRSH3_oplQOWEwHjM6IGHeudn1eWL4O2p2N5D93SOIqpqP16aKCPyO-lH4hZtHZXOLw38E48rA
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.75.0.exe
+sha256=cc41fcbf1957b3e3837928b9b264bd214eec421dbe12cc8422662f0402848329
+marime=6188768
+noutati=Bloc dupa cod: in tabelul de coduri, la Simbol, apar toate blocurile tale din desen; SIMBCOD le pune la punctele cu acel cod
+noutati=Tabelul de coduri: listele si casutele de editare au scris negru pe fundal alb (nu mai sunt texte albe pe alb)
+noutati=Biblioteca de simboluri e din nou ca inainte de 1.74.0
+sig=XlOkw2P6phFNWao24IpKuHgvX6xs1n6z8ubvN6OZNWrbQ2vaeHVU7ii4KbNvtu0wmrYDiB5ocdyQ6H4t2YzGtdVleLmznIwCdHs_7S87lv6qudtlpP8qWua-f1_55PwbU2ZdpcWcxMmIZLPX1dKU_AJrMjAnhclO7FUn2EnTWihA5bDzavFyR9qqrmfiKMJYC7rVPGOXMIiNEG7-dKzMRU6y868sUe4qJXdfRJK8q6NXrh-yiRcFCCtjN9Q5fvSW1BAdWx_QoT8gaVtTAsEnhFjU8mN4C2uZ-L9-WhbAIEVLTkQ1cIiXfDASgV6qsawEFPBGrJOyUnfYdpbl59BMEg
