@@ -1,10 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.75.0
+versiune=1.76.0
 data=20261218
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.75.0.exe
-sha256=cc41fcbf1957b3e3837928b9b264bd214eec421dbe12cc8422662f0402848329
-marime=6188768
-noutati=Bloc dupa cod: in tabelul de coduri, la Simbol, apar toate blocurile tale din desen; SIMBCOD le pune la punctele cu acel cod
-noutati=Tabelul de coduri: listele si casutele de editare au scris negru pe fundal alb (nu mai sunt texte albe pe alb)
-noutati=Biblioteca de simboluri e din nou ca inainte de 1.74.0
-sig=XlOkw2P6phFNWao24IpKuHgvX6xs1n6z8ubvN6OZNWrbQ2vaeHVU7ii4KbNvtu0wmrYDiB5ocdyQ6H4t2YzGtdVleLmznIwCdHs_7S87lv6qudtlpP8qWua-f1_55PwbU2ZdpcWcxMmIZLPX1dKU_AJrMjAnhclO7FUn2EnTWihA5bDzavFyR9qqrmfiKMJYC7rVPGOXMIiNEG7-dKzMRU6y868sUe4qJXdfRJK8q6NXrh-yiRcFCCtjN9Q5fvSW1BAdWx_QoT8gaVtTAsEnhFjU8mN4C2uZ-L9-WhbAIEVLTkQ1cIiXfDASgV6qsawEFPBGrJOyUnfYdpbl59BMEg
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.76.0.exe
+sha256=553e0860d4d0ade4e6f98fd5096248e8badc15ae78fdf4b6d3c3d02adaeece94
+marime=6182020
+noutati=SIMBCOD deschide o fereastra: alegi codul, apoi Simbol StratoriaLT sau Bloc din desen (cu desenul lor), stratul, culoarea si scara
+noutati=Blocurile cu punctul de baza departe de desen (de ex. 0,0) se prind cu centrul pe punct, nu mai ajung departe
+noutati=Tabelul de coduri are coloana Scara bloc
+sig=Sj9G49_bP5uiPEaFx_tdliOoo0Y_bPVJ7TPeTKGMeTvkuBVyYORoD7ebdkZxnDS2RuJ2f5Ez9e1bvo48xsT7MLuh0zO1zFls_q5Z8JbP4DGOJ2eDjWTkmXHbTD7YgixIiFZ12lW9hcLgllBpqc7rStU1GF9qK9xSCAswjjtpD45VgtHBPPdk230ZfrhyEMxTBb_KcmiZycIPclvdEGyfGBvtdwpYFGhYt-CI8sEyNMTp3DEhCSyJLi03iYI8TnfxhXBrU3aH_K89oiWoER2fsZc4UvmtH9VUjuHRn8m0zADu8oId6NOdi-jUkMrDnaiiB387rvu7raaRZxBrQxsQKw
