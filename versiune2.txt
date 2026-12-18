@@ -1,10 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.70.0
-data=20261217
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.70.0.exe
-sha256=77725ddd24e93fe94551b537132d3c5bc411f795ea2a2884882b99d4da8a1cef
-marime=6176967
-noutati=RELEVEU nou: releveul din schita de pe teren. Comanda iti da un prompt pe care il trimiti, cu poza schitei, in AI-ul tau; lipesti raspunsul, il verifici pe loc si se deseneaza camerele, lungimile, usile, ferestrele, suprafetele si tabelul incaperilor
-noutati=CAROIAJ: conturul zonei se vede pe ecran la fiecare click; I (Inapoi) sterge ultimul colt; un singur U anuleaza tot
-noutati=Proces-verbal de vecinatate: cate un rand pentru fiecare latura, cu lungimea ei (1-2, 2-3...), si totalul pe fiecare vecin
-sig=xzekYp1k16-L84bHtQ80DdJg3P_8qDntUPRwbP5vaf_4xrsuTilHdRpqACgTBucnlTZbz5d4sGhOqP3x2tQh4HnXrkaQQihc38AOGNkzQ08pHjxiRXQIDmzTbEVpGFVleKTJDnVAvMjfP_A4xLOQj5LJN58-JcmZr9MMjXXdyxo-b39e5_Nziyw4GfmLZVr00WxGQYWFd8XLapUXX4xXqs2KShAVvD2a7oG6y1IDSYa9tuXXmC6L8lgyKpBVlJ526qFeXX3tPBbArHQXib4FsZjqW2dLqZKLe2GAANd4M3vj0ozrYnOheTcilKk8ly5nM-_IIIAHglesbDw788QBRA
+versiune=1.71.0
+data=20261218
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.71.0.exe
+sha256=84b752b508fb0f21f4a8d211344cb4ba6766778eb630c5e01212a4da1f706af4
+marime=6146973
+noutati=COTCAM (Cotare camere): click pe conturul unei camere sau in interiorul ei si fiecare latura primeste o cota pe interiorul camerei, langa perete, cu 2 zecimale; T schimba textul, D distanta fata de perete
+noutati=Comanda RELEVEU din schita (cu prompt pentru AI) a fost scoasa
+sig=czG7dQS3qM4eSmo681IeM44rjpzxEPoh8GNRZ2OBpZgb10UNoDPyZxSYvzdefeRxnYC0FnIcUFBWAmf_Am_NpZcJJjVrGzBFwAK4GG2_i9J6F_aXDAvZloA3Gdbil8iBxIAcFCgjsVz75Oh_yxLQTnDuTexmN4fVyOfoCoC8ajcs02ilvYcHSKvaYy_EPGzM2Ht9OghIf-JdPBN0z-cy8-ZP-SWA5nYAEUQtbyAQJx9ovHWSfqUyGbA6JCVqEY9haR39lOJpwiT0ojg9hNWXqFrICgqrO5vSbMyD7aWtuORHfMmNUoR2FUiHqAcQs2NboIYzw2rdqMJLbHJTHBjuFQ
