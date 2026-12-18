@@ -1,9 +1,9 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.77.0
+versiune=1.78.0
 data=20261218
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.77.0.exe
-sha256=41624c52a56da494bfb27fff12e9892a4a38129e38711f5542feb9f985c12657
-marime=6180850
-noutati=TXTAPA (TAP): textul conductelor de apa se pune langa conducta (sub sau alaturi, unde dai click), pe doua randuri, ca la canalizare
-noutati=Textul nu mai e peste linie cu fundal mascat; culoarea ramane cea a tipului conductei
-sig=mX-EkNy68xtqvb8S7Aj2NxbyliCoz-XAeYTZG3jNx2kQcBt4e2rf_TUY9-jQ0Q9nWTOyyeDTrelEfJP3XuW3W9wwlnDLOGljamHJQpkqjQ-nTegwfRQtD0UwZs0JhjHApIYx0pBb9Zq1mDsmxF6DaQWNgGwut4rQ3mZ0FkrJeCxqqrmRqN8liuvgNi_EZx6Vxggqx0GMZIbZ_n8h7_jAZffChK04v4MOaF4y8Mnxa9SBRJRWoxeiV2ZlW4SWfu2gkAWszMw5e9nB8XpV7zNSUS6OlYjoMvSl5_fupSSY_GHJeUuwC_mLaPQ36bJMY44ChOQXywis4HufcJMlWefXLg
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.78.0.exe
+sha256=3d7904b35e3363f6507ad22e587f34da93e0178aeeb0dadbf9f050205a72dd5b
+marime=6323528
+noutati=Numerotare CRP si CA (grupul Bransament din Retele): chenar cu linie ca la camine, CRP_01, CA_01..., numarul creste singur
+noutati=NRCAD: in parcele, numerele cadastrale (de ex. 414155) devin Nr. cad. 414155, rotite frumos dupa parcela
+sig=U6UOS7sQOc6AFAWkuq7Y0J_hB4_6psg1ySI6Peve6ESxKZwfyeorXs9sMLO4nG-UuLiSecXm5No8o_mR5RlG1JcJQrFXjLi99NbGJkhDm6xpsDwAc6FZ5xv4HaBgzOJu1XnIwnPCb5EnkwAyF1QMJHWiAEHPT6Td7vqZ3bwiPz24b8VFDN7gsMvhw9iOcD-n4dahFFmyKMFM6vfhnVCR_mXPasOHNCB2LGwWo_NUY25lz36iqcQ9FRD73NC3eW-K_ksv1_WaeD5wYiC9xoK4bTcnjkvBMHfDVl9YYY92a7kUuhljO2RcD7mrIVzSr76AnO6t9sGNeLvjhmPj_srvTQ
