@@ -1,10 +1,8 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.80.0
+versiune=1.80.1
 data=20261222
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.80.0.exe
-sha256=713c7ae673db1b5c4eec1bd60b5ad0d95cadd3c26c05992db74c1ba51fdd8ffc
-marime=6226249
-noutati=Reparatie: pluginul (ribbonul) nu se incarca pe unele calculatoare cu AutoCAD 2025; DLL-urile sunt construite din nou ca in 1.64.0
-noutati=Daca pluginul (ribbonul) nu s-a incarcat la pornire, StratoriaLT incearca singur sa il incarce la prima comanda care are nevoie de el
-noutati=Comanda noua STRATORIA_REPARA: reincarca pluginul si scrie ce il impiedica (fisier lipsa, folder, AutoCAD LT)
-sig=rpO6jCC-FOywlM52y1sC_sT9GTM77aox_AcEDL3AKPVGxT_JVg4U3aZ-cPUT1NwJDc-gE9LBm3PTnWZulppPqm2o6rcYCcTRN_8WKTh3YIrXjTCff7PTUBochQX7JUWYkC3lTye0PLVCcN9mu7V8E-dUx4lnxjWJdKzFxbJrNYH3A8htkcbojyTZ7bvt7q-SCq5u1sZkUJ9OGpd_2jtk9Ck3ehZejWqbZy6jQmtx7NMZ20yZ6J34k4tFTH30m75UoODjPblsqvhjDJ-WwG4xMit--BCJ3vs4Df0w-0yyoy4QlIl765R1YnPh1R1ilYa5x9wEtsyvN3VsVuZrRRzuPQ
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.80.1.exe
+sha256=2dd377af10ca37d6f67823ae98d872735d75a8ade6aa879eeecbb3256abe2502
+marime=6227348
+noutati=Reparatie: PCTREFAC (reraportarea punctelor) se oprea cu "bad argument type: stringp nil" pe un calculator unde PUNCTE nu fusese folosit niciodata
+sig=wyBUDBE8hvKkaSlVwKC7HtpA-7MydQLEiunwQE0Vnnd9wal3Yg5sEt4eqArtll5YgyydtvW6Hc46_LqZWksTkZSvYUS88C5bq11fVnmoVKGxVk9m4A5jtY9LvLOpZcOK9Q0WL8u610q29YOM8Y64e3aj8w2vWw8Teu4V-9IeiLkhIO4O3mfAmkejAhMQOo8sqV7xzeuMeqg8ZT5P-c8RtCOHG4tY7mPknHUMgkG5iGddSIOoGO5SOZfxPSD67gXkmalhbAX4-XbJ03XOqN1aUSN5DZhsGr89YNjDUhY2xbFT8cHVJmM98e-K6r03aWkkEiRHjdzTphuR6XnaKs9amQ
