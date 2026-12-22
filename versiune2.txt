@@ -1,8 +1,10 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.80.1
+versiune=1.81.0
 data=20261222
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.80.1.exe
-sha256=2dd377af10ca37d6f67823ae98d872735d75a8ade6aa879eeecbb3256abe2502
-marime=6227348
-noutati=Reparatie: PCTREFAC (reraportarea punctelor) se oprea cu "bad argument type: stringp nil" pe un calculator unde PUNCTE nu fusese folosit niciodata
-sig=wyBUDBE8hvKkaSlVwKC7HtpA-7MydQLEiunwQE0Vnnd9wal3Yg5sEt4eqArtll5YgyydtvW6Hc46_LqZWksTkZSvYUS88C5bq11fVnmoVKGxVk9m4A5jtY9LvLOpZcOK9Q0WL8u610q29YOM8Y64e3aj8w2vWw8Teu4V-9IeiLkhIO4O3mfAmkejAhMQOo8sqV7xzeuMeqg8ZT5P-c8RtCOHG4tY7mPknHUMgkG5iGddSIOoGO5SOZfxPSD67gXkmalhbAX4-XbJ03XOqN1aUSN5DZhsGr89YNjDUhY2xbFT8cHVJmM98e-K6r03aWkkEiRHjdzTphuR6XnaKs9amQ
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.81.0.exe
+sha256=ce93f255851a46dd14cd6cfb632b99050bd0ab36671d2785b8379dcd07cd6912
+marime=6187867
+noutati=Toate comenzile verificate: CAROIAJ pe contururi cu multe varfuri, NRCRP cu optiunea Numar, puncte pe straturi blocate, PDF cu mai multe pagini
+noutati=Mai rapid: incarcarea la fiecare desen, INTERP3D, COTAMODEL, INSMULT, PCTRARIRE
+noutati=PCTNOU deseneaza imediat fiecare punct; LATURI scrie o singura data latura comuna
+sig=uyYleNoWmrT8nRLePXYNo0RzYT8nRJ7p_0deg4BxzpgUnhwa47Z99Wm9M8OYl2MUoOyOSsxbJJUKByhirnqdVHCF--yKJQq-RV3FTuMTse1UYDbqsXl9jFgejN7hRQ4UtGYDPUt8JHel1H9pQYGhIv6kHTrb8gzZ9PI_fQHQB8rLrDDp53Dtk8jagM8qg2HcUviHfVbeZfpTb50eBczwGv7zTHDLJ4gHLxg9TYYcURUwYZ_4M9xitJt0dZvoqUaJDQGSLsRTO71juLviEF38jZeMtiJSXlzwlL206SlBBM6oIqGuD6i0RGkBd1BRnIJPKTwCqUOmWnv-JCJtja49jA
