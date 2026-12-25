@@ -1,8 +1,12 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.80.1
-data=20261222
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.80.1.exe
-sha256=2dd377af10ca37d6f67823ae98d872735d75a8ade6aa879eeecbb3256abe2502
-marime=6227348
-noutati=Reparatie: PCTREFAC (reraportarea punctelor) se oprea cu "bad argument type: stringp nil" pe un calculator unde PUNCTE nu fusese folosit niciodata
-sig=wyBUDBE8hvKkaSlVwKC7HtpA-7MydQLEiunwQE0Vnnd9wal3Yg5sEt4eqArtll5YgyydtvW6Hc46_LqZWksTkZSvYUS88C5bq11fVnmoVKGxVk9m4A5jtY9LvLOpZcOK9Q0WL8u610q29YOM8Y64e3aj8w2vWw8Teu4V-9IeiLkhIO4O3mfAmkejAhMQOo8sqV7xzeuMeqg8ZT5P-c8RtCOHG4tY7mPknHUMgkG5iGddSIOoGO5SOZfxPSD67gXkmalhbAX4-XbJ03XOqN1aUSN5DZhsGr89YNjDUhY2xbFT8cHVJmM98e-K6r03aWkkEiRHjdzTphuR6XnaKs9amQ
+versiune=1.85.0
+data=20261225
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.85.0.exe
+sha256=0bcce78b9e6cfb44580bbf17715a5a7115580d6c5d68c9eaa7e623c1087552e4
+marime=6955746
+noutati=Nou: Copiere – comanda COPY din AutoCAD, direct în tabul StratoriaLT.
+noutati=Nou: Iconițe Tehnic – un stil nou, sobru, în gri și albastru. Alte stiluri sunt în Setări → Proiect → Aspect.
+noutati=Nou: Ribbon reorganizat – comenzile sunt grupate logic; căminele, conductele și lungimile sunt împreună.
+noutati=Nou: Repornire automată – AutoCAD se deschide singur după actualizare.
+noutati=Bug fixes
+sig=PLr3aTienZ2w0LOcV6mWZ3iJ5Dulnu-L9uclxzYt-eDb1cAh1iENhUKE1RlhqVL0jkg64rENchjez0BOpbXo5a61EXOlf2KT7pnqflGVurWL3MPEHqxsEQRA1SO98S4gjd-6A0KpVjrcQBxIwzNPU_6dOsA6TywlNndkpsuECWUFjHeaSYfW5XSOtNVejeP-4MKrWWhQVTRTqwo3s8A6JTCts98FfLtjQr4fEKEEnZzPfY-_3lVr7hl_f6x7N_WpL8HraUdsZkaphe8qsNR2CVDFhy4LiCXrFMDeyA34IHflWkQm2RdMj1JWDrerLlFAKpQ8IOomv_TYxBIEob5HMA
