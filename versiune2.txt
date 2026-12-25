@@ -1,12 +1,13 @@
 STRATORIALT-VERSIUNE-1
-versiune=1.83.0
+versiune=1.84.0
 data=20261225
-url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.83.0.exe
-sha256=3014dbde6c437c9d43e96e16cd4de1ae2f147f477566e339df908c3f1cc87dfb
-marime=6343010
+url=https://raw.githubusercontent.com/gherasarazvan/StratoriaLT-licente/main/StratoriaLT-Setup-1.84.0.exe
+sha256=93e9336bea283623745c40de072143d26b01327516a6199f6c308ddbc67e51d1
+marime=9066997
 noutati=Nou: Copiere – comanda COPY din AutoCAD, direct în tabul StratoriaLT.
 noutati=Nou: Iconițe Profesional – un stil nou, cu linii curate și o culoare pentru fiecare panou.
 noutati=Nou: Ribbon reorganizat – comenzile sunt grupate logic; căminele, conductele și lungimile sunt împreună.
 noutati=Nou: Repornire automată – AutoCAD se deschide singur după actualizare.
+noutati=Nou: Iconițe Premium – patru stiluri noi, în Setări → Proiect → Aspect: Cristal, Noir, Aurora și Sticlă.
 noutati=Bug fixes
-sig=KKF0-UGc6ovFIKohh_h3X-1o3R-5LQ3LkzIzZmwyHqTxi9rmTe2zSqvel97nCMOS8b1Q-DKR49cV2AJvAk7gSsX_IL2z2WnC1OnharZXVeaRgBXV06yVKv6pp6O0XuOBJAWLrsQN7ymtsPNocmzMOlt7GOAlqoakHyzuCBg2Snd61jJQQMdph_fW9OpMgtFQ6cbBocATnNY__qqQ4o0XjXfx8Fgw5oDnMkCJ9lzPRnzw5Vxi25cszEYqaPSwULgWbFErss4cvVH6IsW-pKAp15goOGVYS5QLrZR-3uzOgoiRHs5nwom0iv994ya50YozSD-AbRvKPqAFv1KZOWe3Xg
+sig=n8FnhVhtW9GMovM-DDdjKaU8ySJDbLy9hnYPkHI-GjwWNTXu7-lVwlrjWeLQzxs2PRL4Bd7YBfNrUu_uOiH3tIQwALOhF8cA1x_cC6VnN7ySzBJ6sNpe-y-pitqe9GVerqRN6nebsR7JMSqWsQlcUAw1SgRNTdP1CmouQvmlEzOlB_rCmrqtym0u400eeAuNpyRHVksIr0h2A1EVMwVpYdrJzy4mwPEmPhE7RcCHkGEU7GxrfpiSwnAZA5NjKLe_FFy3ic4e2pWRHBa_nVNSfNH5fh5vkhzSLWCgC1x4iF1PaK24T8xJCHlsH7UFmKZ1fP6qDr4UUYXeIMVI2FSiTg
